@@ -52,3 +52,31 @@ La présence d'un projet dans le [catalogue de candidats](ecosystem-candidates.m
 
 ## English summary
 OSEF proposes a 14-domain research taxonomy covering banking, microfinance, card payments, interoperability, wallets, open banking, financial ledgers, international payments, messaging, compliance, payment orchestration, billing, data and infrastructure. All candidate projects require independent verification of license, repository, features, governance and contribution process before being listed as verified.
+
+
+## Extension 2026-12-19 — 20 axes opérationnels de veille (sans renumérotation des codes historiques)
+
+| Axe | Domaine couvert | Code historique |
+|---|---|---|
+| 1 | Core banking, microfinance et crédit | D01–D02 |
+| 2 | Switches et interopérabilité | D04 |
+| 3 | Monétique ISO 8583 | D03 |
+| 4 | Cartes, EMV, TPE, SoftPOS, GAB, CMS, TMS, 3DS | D03 |
+| 5 | Passerelles et orchestration | D11 |
+| 6 | Mobile Money et wallets ; transferts transfrontaliers | D05, D08 |
+| 7 | Ledger, comptabilité et réconciliation | D07 |
+| 8 | ISO 20022, SWIFT, XSD et FIX | D09 |
+| 9 | Open Banking / Open Finance | D06 |
+| 10 | Facturation, trésorerie et recouvrement | D12 |
+| 11 | Fraude, AML et surveillance des transactions | D10 |
+| 12 | KYC, KYB et identité numérique | D10 |
+| 13 | Cryptographie et HSM | D03, D14 |
+| 14 | Marchés financiers, risques et trading | D13 |
+| 15 | Assurance et actuariat | D02, D13 |
+| 16 | Data Engineering | D13 |
+| 17 | IA appliquée à la finance | D13 |
+| 18 | Cloud souverain et HA | D14 |
+| 19 | Observabilité et résilience des paiements | D14 |
+| 20 | Cybersécurité, DevSecOps, RegTech | D10, D14 |
+
+Transversaux : FINOS (modèles, architecture, processus métiers), LF Decentralized Trust (DLT et tokenisation), OpenWallet Foundation, écosystèmes d'Afrique et standards financiers. Les 20 axes sont une vue opérationnelle des codes D01–D14, non des identifiants de Labs nouveaux. Les référentiels existants et leurs rattachements sont conservés.
