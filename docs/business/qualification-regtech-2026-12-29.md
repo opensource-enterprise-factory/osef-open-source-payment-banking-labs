@@ -87,3 +87,11 @@ Les informations héritées des précédentes qualifications sont accessibles da
 | 46 | Gabon | Finam | EMF | P2 | G : nom figurant dans annuaire GIMAC par pays | Q | Q | ? | ? | P | Dossier microfinance et traitement des faux rejets ; à vérifier : échantillon synthétique, politique de décision et procédure d'exception | DG/DSI, conformité, opérations |
 | 47 | Gabon | Airtel Money | Mobile money | P2 | G : nom figurant dans annuaire GIMAC par pays | Q | Q | ? | ? | P | Identité wallet, révocation et continuité ; à vérifier : échantillon synthétique, politique de décision et procédure d'exception | Direction wallet, CTO, conformité/DPO |
 | 48 | Guinée équatoriale | Bange Bank | Banque | P3 | G : nom figurant dans annuaire GIMAC par pays | Q | P | ? | ? | Q | Preuves d'échange, langue espagnole et périmètre local ; à vérifier : inventaire exigences, habilitations et échantillon de preuves | DSI/architecture, conformité/LBC-FT, DPO |
+| 49 | Guinée équatoriale | Muni Dinero | Mobile money | P3 | G : nom figurant dans annuaire GIMAC par pays | Q | Q | ? | ? | P | Identité wallet et contrôle des partenaires, langue espagnole ; à vérifier : échantillon synthétique, politique de décision et procédure d'exception | Direction wallet, CTO, conformité/DPO |
+| 50 | Tchad | Banque Commerciale du Chari | Banque | P3 | G : nom figurant dans annuaire GIMAC par pays | P | Q | ? | ? | Q | Continuité locale, dossier bancaire et preuves d'échange ; à vérifier : inventaire services critiques, RTO/RPO et preuve de restauration | DSI/architecture, conformité/LBC-FT, DPO |
+
+## Contrôle de cohérence
+
+- 50 IDs historiques uniques ; 30 UMOA, 20 CEMAC ; priorités historiques : P1 13, P2 32, P3 5.
+- Parcours principaux proposés : K 24, S 11, R 15, C 0, A 0 (pistes conditionnelles non confirmées sur 50 comptes). Les cinq axes sont traités par compte.
+- Aucun nouveau compte, SKU, prix, contact, engagement commercial ou changement CRM. Qualification documentaire uniquement ; toute démarche ultérieure nécessite une autorisation distincte.
