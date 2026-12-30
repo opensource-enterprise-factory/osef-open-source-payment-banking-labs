@@ -1,4 +1,4 @@
-# OSEF — Open Source Fraud Engineering (OSFE)
+# OSEF — Open Source Fraud Engineering (OSEF)
 
 **Statut : programme proposé et documenté, lancement opérationnel à valider.**
 **Périmètre : Afrique francophone, avec veille et contributions upstream internationales.**
@@ -8,7 +8,7 @@
 
 Former et mobiliser un collectif d'ingénieurs capables **d'évaluer, déployer en laboratoire, intégrer, tester, sécuriser, exploiter et contribuer** à plusieurs solutions open source de lutte contre la fraude financière. Construire des éléments de preuve reproductibles plutôt que promouvoir un seul moteur.
 
-L'OSFE n'est **pas** un système antifraude de production, une certification de conformité ni une offre commerciale validée.
+L'OSEF n'est **pas** un système antifraude de production, une certification de conformité ni une offre commerciale validée.
 
 ## 2. Objectifs mesurables — objectifs cibles, non résultats acquis
 
@@ -50,7 +50,7 @@ L'architecture de référence **n'impose pas** l'intégration directe de ces mot
 
 ## 5. Gouvernance proposée pour 20 ingénieurs en soirée/week-end
 
-**Rôles à pourvoir volontairement**, sans désignation automatique : un coordinateur OSFE, un référent par workstream (cumul possible), un relecteur indépendant des résultats, et un point de contact sécurité/licences.
+**Rôles à pourvoir volontairement**, sans désignation automatique : un coordinateur OSEF, un référent par workstream (cumul possible), un relecteur indépendant des résultats, et un point de contact sécurité/licences.
 
 Rythme conseillé : un planning asynchrone hebdomadaire, un créneau de revue technique, un sprint de contribution en week-end, et une démonstration mensuelle uniquement si preuves suffisantes.
 
@@ -114,7 +114,7 @@ Données hebdomadaires à **renseigner à partir de preuves**, non inventées : 
 
 ## 11. Extension fédératrice 2027 — OSEF Financial Crime & Compliance Engineering
 
-Proposition du 30 décembre 2026, rattachée à [#88](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/88). OSFE reste l'identifiant historique; les six WS, gates et documents précédents restent applicables. Cette extension ne constitue ni certification ni offre approuvée. Aucun nouveau dépôt, SKU ou ticket de lab créé.
+Proposition du 30 décembre 2026, rattachée à [#88](https://github.com/opensource-enterprise-factory/osef-open-source-payment-banking-labs/issues/88). OSEF est le nom du programme; les références historiques restent traçables; les six WS, gates et documents précédents restent applicables. Cette extension ne constitue ni certification ni offre approuvée. Aucun nouveau dépôt, SKU ou ticket de lab créé.
 
 ### Six domaines fonctionnels (complémentaires aux WS historiques)
 
